@@ -1,0 +1,15 @@
+{
+  "name": "dtek-monitor-bot",
+  "version": "1.0.0",
+  "description": "Telegram-бот: сповіщення про зміни графіків відключень ДТЕК ДнЕМ",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "logs": "wrangler tail",
+    "test": "node test/smoke.js"
+  },
+  "devDependencies": {
+    "wrangler": "3.114.17"
+  }
+}

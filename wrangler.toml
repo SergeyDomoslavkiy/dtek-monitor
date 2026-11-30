@@ -1,0 +1,21 @@
+name = "dtek-monitor-bot"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+# Перевірка графіків кожні 5 хвилин
+[triggers]
+crons = ["*/5 * * * *"]
+
+# id з'явиться після: npx wrangler kv namespace create KV
+[[kv_namespaces]]
+binding = "KV"
+id = "09099f206a9a4c729de996d572721c8f"
+
+[vars]
+REGION_ID = "3"   # Дніпро
+DSO_ID = "301"    # ДнЕМ (303 — ЦЕК)
+# ALLOWED_CHAT_IDS = "123456789"  # обмежити доступ до бота лише цими чатами
+
+# Секрети (не в репозиторії):
+#   npx wrangler secret put TELEGRAM_BOT_TOKEN
+#   npx wrangler secret put WEBHOOK_SECRET
