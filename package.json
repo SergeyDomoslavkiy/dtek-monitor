@@ -4,12 +4,15 @@
   "description": "Telegram-бот: сповіщення про зміни графіків відключень ДТЕК ДнЕМ",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
   "scripts": {
     "deploy": "wrangler deploy",
     "logs": "wrangler tail",
     "test": "node test/smoke.js"
   },
   "devDependencies": {
-    "wrangler": "3.114.17"
+    "wrangler": "4.165.0"
   }
 }

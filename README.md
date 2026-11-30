@@ -18,7 +18,7 @@ Telegram-бот, який стежить за графіком відключе�
 
 ## Запуск
 
-Потрібно: Node.js 18+, акаунт Telegram, безкоштовний акаунт [Cloudflare](https://dash.cloudflare.com/sign-up).
+Потрібно: Node.js 22.12+, акаунт Telegram, безкоштовний акаунт [Cloudflare](https://dash.cloudflare.com/sign-up).
 
 ### 1. Створити бота
 
